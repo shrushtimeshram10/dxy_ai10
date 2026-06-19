@@ -1,0 +1,16 @@
+# Environment files
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+backend/venv/
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Build
+dist/
